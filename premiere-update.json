@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "extensionId": "ai.saasflash.fluxpremiere",
+  "version": "0.3.0",
+  "zxpUrl": "https://raw.githubusercontent.com/paras582/flux-updates/premiere-updates/Flux-Premiere-0.3.0.zxp",
+  "sha256": "72d7ea2cc1e97d89abe569d182a05a1cd01eb8e2f4341fedb411c8a3e6f1aa35",
+  "notes": "Cut voiceover pauses on the current Premiere sequence. Flux verifies that downstream audio and video shift together and guides you through Premiere’s Extract when automatic dispatch is unavailable. This build connects in-panel updates.\n",
+  "publishedAt": "2026-12-08T11:57:43.846Z",
+  "platforms": {
+    "darwin": {
+      "zxpUrl": "https://raw.githubusercontent.com/paras582/flux-updates/premiere-updates/Flux-Premiere-0.3.0.zxp",
+      "sha256": "72d7ea2cc1e97d89abe569d182a05a1cd01eb8e2f4341fedb411c8a3e6f1aa35"
+    },
+    "win32": {
+      "zxpUrl": "https://raw.githubusercontent.com/paras582/flux-updates/premiere-updates/Flux-Premiere-0.3.0.zxp",
+      "sha256": "72d7ea2cc1e97d89abe569d182a05a1cd01eb8e2f4341fedb411c8a3e6f1aa35"
+    }
+  }
+}
